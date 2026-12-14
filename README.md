@@ -1,5 +1,12 @@
-## Hi there 👋
+<p align="center">
+  <img src="./GitHub Banner.png" width="100%"/>
+</p>
 
+<h2 align="center">✨ Olá, eu sou João Duarte!</h2>
+<p align="center">
+  <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Linux/linux3.svg">
+  <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Windows/windows2.svg">
+</p>
 <!--
 **ppiettro/ppiettro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
