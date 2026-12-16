@@ -60,7 +60,7 @@ Sou João Duarte, graduando em **Ciência da Computação** na **Universidade Fe
 
    <h3>Serviços e Ferramentas</h3>
    <div>
-     <img height="30px" src="./Badges/VirtualBox.svg"/>
+     <img height="30px" src="./Badges/VirtualBox_Badge.svg"/>
    </div>
    
  </div>
