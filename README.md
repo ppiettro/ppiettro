@@ -51,7 +51,7 @@ Sou João Duarte, graduando em **Ciência da Computação** na **Universidade Fe
 
    <h3>Linguagens de Programação e Script</h3>
    <div>
-     <img height="30px" src="./Badges/Bash_Badge.svg" />
+     <img height="30px" src="./Badges/Bash_Badge.svg"/>
      <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Python/python3.svg"/>  
      <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/C/c1.svg"/>  
      <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/C++/c++1.svg"/>  
@@ -60,7 +60,7 @@ Sou João Duarte, graduando em **Ciência da Computação** na **Universidade Fe
 
    <h3>Serviços e Ferramentas</h3>
    <div>
-
+     <img height="30px" src="./Badges/VirtualBox.svg"/>
    </div>
    
  </div>
