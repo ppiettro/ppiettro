@@ -4,15 +4,15 @@
 </div>
 
 <div align="center">
-  <img src="./widgets/GitHub Banner.png" width="100%"/>
+  <img src="./widgets/GitHub Banner.png" width="100%" alt="Banner"/>
 </div>
 
 <div align="center">
-  <img height="30px" src="./Badges/Redes_Badge.svg"/>
+  <img height="30px" src="./Badges/Redes_Badge.svg" alt="Redes"/>
   
-  <img height="30px" src="./Badges/SOC_Blue_Team_Badge.svg"/>
+  <img height="30px" src="./Badges/SOC_Blue_Team_Badge.svg" alt="SOC e Blue Team"/>
   
-  <img height="30px" src="./Badges/SIEM_Badge.svg"/>
+  <img height="30px" src="./Badges/SIEM_Badge.svg" alt="SIEM"/>
 </div>
 
 <div align="center">
@@ -20,28 +20,30 @@
 </div> 
   
 <div align="center">
-  <img src="https://img.shields.io/badge/PowerShel%20Script-%230c476e?style=for-the-badge&color=%2337b8f9"/>
+  <img src="https://img.shields.io/badge/PowerShell%20Script-%2337b8f9?style=for-the-badge&color=%2337b8f9" alt="PowerShell Script"/>
   
-  <img src="https://img.shields.io/badge/Aplica%C3%A7%C3%B5es%20Web-%230c476e?style=for-the-badge&color=%2337b8f9"/>
+  <img src="https://img.shields.io/badge/Aplica%C3%A7%C3%B5es%20Web-%230c476e?style=for-the-badge&color=%2337b8f9" alt="Web Application"/>
   
-  <img src="https://img.shields.io/badge/Wazuh-%230c476e?style=for-the-badge&color=%2337b8f9"/>
+  <img src="https://img.shields.io/badge/Wazuh-%230c476e?style=for-the-badge&color=%2337b8f9" alt="Wazuh"/>
+  
+  <img src="https://img.shields.io/badge/WireShark-%2337b8f9?style=for-the-badge&color=%2337b8f9" alt="WireShark"/>
 </div>
 
-## Sobre mim
+## 🛡️ Sobre mim
 
 Sou João Duarte, graduando em **Ciência da Computação** na **Universidade Federal do Ceará (UFC)**, com formação técnica em Redes de Computadores e foco atual em **Cibersegurança Defensiva (Blue Team / SOC)**.
 
 - **Área de foco:** estou me preparando para entrar na linha de frente como **Analista de SOC Nível 1 / Junior Cybersecurity Analyst**, aprofundando conhecimentos em monitoramento contínuo, análise de logs, correlação de eventos e resposta a incidentes.
-- **Estudo atual** Cursando a trilha **Junior Cybersecurity Analyst** no **Hack The Box (HTB)** para que possa consolidar meu aprendizado sobre cibersegurança ofensiva e defensiva.
+- **Estudo atual:** Cursando a trilha **Junior Cybersecurity Analyst** no **Hack The Box (HTB)** para que possa consolidar meu aprendizado sobre cibersegurança ofensiva e defensiva.
 - **Prática Contínua:** Aplico os conceitos teóricos diretamente em ambientes simulados através dos laboratórios da plataforma HTB, com destaque para os desafios **Sherlocks** voltados à investigação forense, detecção de ameaças e análise de incidentes reais.
 
- ## Tecnologias e Ferramentas
+ ## ⚙️ Tecnologias e Ferramentas
  <div>
    <h3>Sistemas</h3>
    <div>
-     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Linux/linux2.svg"/>
-     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Ubuntu/ubuntu1.svg"/>
-     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Windows/windows2.svg"/>
+     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Linux/linux2.svg" alt="Linux"/>
+     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Ubuntu/ubuntu1.svg" alt="Ubuntu"/>
+     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Windows/windows2.svg" alt="Windows"/>
    </div>
 
    <h3>Segurança e Monitoramento</h3>
@@ -51,24 +53,24 @@ Sou João Duarte, graduando em **Ciência da Computação** na **Universidade Fe
 
    <h3>Linguagens de Programação e Script</h3>
    <div>
-     <img height="30px" src="./Badges/Bash_Badge.svg"/>
-     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Python/python3.svg"/>  
-     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/C/c1.svg"/>  
-     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/C++/c++1.svg"/>  
-     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Git/git1.svg"/>  
+     <img height="30px" src="./Badges/Bash_Badge.svg" alt="Bash"/>
+     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Python/python3.svg" alt="Python"/>  
+     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/C/c1.svg" alt="C"/>  
+     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/C++/c++1.svg" alt="C++"/>  
+     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Git/git1.svg" alt="Git"/>  
    </div>
 
    <h3>Serviços e Ferramentas</h3>
    <div>
-     <img height="30px" src="./Badges/VirtualBox_Badge.svg"/>
+     <img height="30px" src="./Badges/VirtualBox_Badge.svg" alt="VirtualBox"/>
    </div>
  </div>
 
-## Laboratórios
+## 🔍 Laboratórios e Projetos
 
 <!-- 
 <table>
-  <!--  Badges e Ícones dos Laboratórios 
+
   <tr>
     <td align="center" width="33%">
       <a href="[lab_readme_path]">
@@ -77,14 +79,12 @@ Sou João Duarte, graduando em **Ciência da Computação** na **Universidade Fe
     </td>
   </tr> 
 
-  <!-- Títulos dos Laboratórios 
   <tr>
     <td align="center">
       <strong><a href="[lab_readme_path]">[Título/Lab]</a></strong>
     </td>
   </tr>
-  
-  <!-- Categoria e Plataforma / Data 
+
   <tr>
     <td align="center">
       <sub>🔍 [Categoria] • 🛡️ [Plataforma]</sub>
@@ -94,23 +94,21 @@ Sou João Duarte, graduando em **Ciência da Computação** na **Universidade Fe
 </table>
  -->
 
-## Onde me encontrar:
+## 🤝 Onde me encontrar:
 <div align="center">
   <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-aleixo-duarte-7b9020311/" target="_blank">
-    <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/LinkedIn/linkedin1.svg"/>
+    <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/LinkedIn/linkedin1.svg" alt="LinkedIn"/>
   </a>
   
   <a href="https://profile.hackthebox.com/profile/019d7ec3-53d5-73fd-8a3f-25c428d0ac06?utm_medium=copy_url" target="_blank">
-    <img height="30px" src="./Badges/HTB_Badge.svg"/>
+    <img height="30px" src="./Badges/HTB_Badge.svg" alt="Hack The Box"/>
   </a>
   
   <a href="https://leetcode.com/u/kkPeterkk/" target="_blank">
-    <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/LeetCode/leetcode2.svg"/>
+    <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/LeetCode/leetcode2.svg" alt="Leetcode"/>
   </a>
 </div>
 
-
 <picture>
-
   <img src="./widgets/night_city.gif" width="100%" height="100%" alt="Night_City"/>
 </picture>
