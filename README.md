@@ -4,7 +4,7 @@
 </div>
 
 <div align="center">
-  <img src="./GitHub Banner.png" width="100%"/>
+  <img src="./widgets/GitHub Banner.png" width="100%"/>
 </div>
 
 <div align="center">
@@ -62,7 +62,6 @@ Sou João Duarte, graduando em **Ciência da Computação** na **Universidade Fe
    <div>
      <img height="30px" src="./Badges/VirtualBox_Badge.svg"/>
    </div>
-   
  </div>
 
 ## Laboratórios
@@ -108,6 +107,8 @@ Sou João Duarte, graduando em **Ciência da Computação** na **Universidade Fe
   <a href="https://leetcode.com/u/kkPeterkk/" target="_blank">
     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/LeetCode/leetcode2.svg"/>
   </a>
-
-  
 </div>
+
+
+
+
