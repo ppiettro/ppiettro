@@ -109,6 +109,6 @@ Sou João Duarte, graduando em **Ciência da Computação** na **Universidade Fe
   </a>
 </div>
 
-
+<img src="./widgets/night_city.gif"/>
 
 
