@@ -8,11 +8,11 @@
 </div>
 
 <div align="center">
-  <img height="30px" src="./Redes_Badge.svg"/>
+  <img height="30px" src="./Badges/Redes_Badge.svg"/>
   
-  <img height="30px" src="./SOC_Blue_Team_Badge.svg"/>
+  <img height="30px" src="./Badges/SOC_Blue_Team_Badge.svg"/>
   
-  <img height="30px" src="./SIEM_Badge.svg"/>
+  <img height="30px" src="./Badges/SIEM_Badge.svg"/>
 </div>
 
 <div align="center">
@@ -35,7 +35,35 @@ Sou João Duarte, graduando em **Ciência da Computação** na **Universidade Fe
 - **Estudo atual** Cursando a trilha **Junior Cybersecurity Analyst** no **Hack The Box (HTB)** para que possa consolidar meu aprendizado sobre cibersegurança ofensiva e defensiva.
 - **Prática Contínua:** Aplico os conceitos teóricos diretamente em ambientes simulados através dos laboratórios da plataforma HTB, com destaque para os desafios **Sherlocks** voltados à investigação forense, detecção de ameaças e análise de incidentes reais.
 
+ ## Tecnologias e Ferramentas
+ <div>
+   <h3>Sistemas</h3>
+   <div>
+     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Linux/linux2.svg"/>
+     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Ubuntu/ubuntu1.svg"/>
+     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Windows/windows2.svg"/>
+   </div>
 
+   <h3>Segurança e Monitoramento</h3>
+   <div>
+     
+   </div>
+
+   <h3>Linguagens de Programação e Script</h3>
+   <div>
+     <img height="30px" src="./Badges/Bash_Badge.svg" />
+     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Python/python3.svg"/>  
+     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/C/c1.svg"/>  
+     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/C++/c++1.svg"/>  
+     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Git/git1.svg"/>  
+   </div>
+
+   <h3>Serviços e Ferramentas</h3>
+   <div>
+
+   </div>
+   
+ </div>
 
 ## Laboratórios
 
@@ -66,32 +94,3 @@ Sou João Duarte, graduando em **Ciência da Computação** na **Universidade Fe
   
 </table>
  -->
-
- ## Tecnologias e Ferramentas
- <div>
-   <h3>Sistemas</h3>
-   <div>
-     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Linux/linux2.svg"/>
-     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Ubuntu/ubuntu1.svg"/>
-     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Windows/windows2.svg"/>
-   </div>
-
-   <h3>Segurança e Monitoramento</h3>
-   <div>
-     
-   </div>
-
-   <h3>Linguagens de Programação e Script</h3>
-   <div>
-     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Python/python3.svg"/>  
-     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/C/c1.svg"/>  
-     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/C++/c++1.svg"/>  
-     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Git/git1.svg"/>  
-   </div>
-
-   <h3>Serviços e Ferramentas</h3>
-   <div>
-     
-   </div>
-   
- </div>
