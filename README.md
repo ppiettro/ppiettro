@@ -94,3 +94,20 @@ Sou João Duarte, graduando em **Ciência da Computação** na **Universidade Fe
   
 </table>
  -->
+
+## Onde me encontrar:
+<div align="center">
+  <a href="www.linkedin.com/in/joão-pedro-aleixo-duarte-7b9020311" target="_blank">
+    <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/LinkedIn/linkedin1.svg"/>
+  </a>
+  
+  <a href="https://profile.hackthebox.com/profile/019d7ec3-53d5-73fd-8a3f-25c428d0ac06?utm_medium=copy_url" target="_blank">
+    <img height="30px" src="./Badges/HTB_Badge.svg"/>
+  </a>
+  
+  <a href="https://leetcode.com/u/kkPeterkk/" target="_blank">
+    <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/LeetCode/leetcode2.svg"/>
+  </a>
+
+  
+</div>
