@@ -97,7 +97,7 @@ Sou João Duarte, graduando em **Ciência da Computação** na **Universidade Fe
 
 ## Onde me encontrar:
 <div align="center">
-  <a href="www.linkedin.com/in/joão-pedro-aleixo-duarte-7b9020311" target="_blank">
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-aleixo-duarte-7b9020311/" target="_blank">
     <img height="30px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/LinkedIn/linkedin1.svg"/>
   </a>
   
